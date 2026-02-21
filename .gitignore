@@ -1,0 +1,7 @@
+app/build
+gradle
+.idea
+*.iml
+.lh/
+.history/
+.gradle/
